@@ -1,0 +1,6 @@
+Watching 1 token(s); alert threshold 0.05% vs first price; 3 cycles, 20.0s apart. Ctrl-C to stop.
+Data by CoinGecko API
+[1] JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN: baseline $0.198632
+[2] JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN: $0.198632 (+0.00% vs baseline)
+[3] JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN: $0.198632 (+0.00% vs baseline)
+Watch finished.

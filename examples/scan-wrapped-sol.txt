@@ -1,0 +1,23 @@
+====================================================================
+Wrapped SOL (SOL)
+Mint: So11111111111111111111111111111111111111112
+--------------------------------------------------------------------
+Price (USD):        $60.36   24h change: n/a
+Market cap:         $836,891,900
+FDV:                $837,055,935
+Liquidity (pools):  $16,056,431,494
+24h volume:         $2,186,897,564
+Top pools:
+  - MONERO / SOL [raydium-clmm] liquidity $1,910,864,569, 24h vol $3,423,500
+  - MONERO / SOL [raydium-clmm] liquidity $1,906,984,522, 24h vol $3,124,842
+  - MONERO / SOL [raydium-clmm] liquidity $1,001,580,899, 24h vol $4,183,639
+--------------------------------------------------------------------
+RISK SCORE: 0/100  ->  LOW
+  [+] deep liquidity ($16,056,431,494 across pools)
+  [+] liquidity spread across 3 pools (top pool 12%)
+  [?] not verified: mint/freeze authority and GT Score (need a CoinGecko API key — see README)
+--------------------------------------------------------------------
+Data by CoinGecko API
+Risk score computed by TailGuard from the data above (not a CoinGecko field). Not financial advice.
+(API mode: keyless)
+====================================================================

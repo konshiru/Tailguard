@@ -1,0 +1,14 @@
+# Secrets — NEVER commit an API key (a leaked key disqualifies this entry)
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

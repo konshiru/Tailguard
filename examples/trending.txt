@@ -1,0 +1,17 @@
+Solana trending pools — base tokens screened by TailGuard risk score
+--------------------------------------------------------------------
+SCORE  BAND      TOKEN                 PRICE           LIQUIDITY
+25     MODERATE  Quantum Inu (QI)      $0.000531       $51,150
+       top flag: thin liquidity ($51,150)
+28     MODERATE  Claudia (CLAUDIA)     $0.015124       $368,814
+       top flag: modest liquidity ($368,814)
+53     HIGH      Justice for Liang Jie $0.000232       $30,700
+       top flag: very thin liquidity ($30,700) — slippage will be severe
+53     HIGH      Justice For Poppy (Po $0.000089       $12,824
+       top flag: very thin liquidity ($12,824) — slippage will be severe
+65     HIGH      Hearing Rumors (RUMOR $0.000124       $19,618
+       top flag: very thin liquidity ($19,618) — slippage will be severe
+--------------------------------------------------------------------
+Data by CoinGecko API
+Risk score computed by TailGuard from the data above (not a CoinGecko field). Not financial advice.
+(API mode: keyless; run `scan <MINT>` for the full report on any token)

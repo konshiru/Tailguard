@@ -1,0 +1,24 @@
+====================================================================
+Bonk (Bonk)
+Mint: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+--------------------------------------------------------------------
+Price (USD):        $0.000002   24h change: -3.0%
+Market cap:         $165,945,764
+FDV:                $165,945,764
+Liquidity (pools):  $1,308,376
+24h volume:         $531,556
+Top pools:
+  - Bonk / USDC [meteora] liquidity $184,673, 24h vol $223,038
+  - Bonk / SOL [orca] liquidity $184,045, 24h vol $243,551
+  - Bonk / SOL [meteora] liquidity $30,504, 24h vol $10,599
+--------------------------------------------------------------------
+RISK SCORE: 15/100  ->  LOW
+  [!] FDV is 127x the liquidity — the market cap is mostly air; there is not enough depth to exit at this valuation
+  [+] workable liquidity ($1,308,376 across pools)
+  [+] liquidity spread across 3 pools (top pool 14%)
+  [?] not verified: mint/freeze authority and GT Score (need a CoinGecko API key — see README)
+--------------------------------------------------------------------
+Data by CoinGecko API
+Risk score computed by TailGuard from the data above (not a CoinGecko field). Not financial advice.
+(API mode: keyless)
+====================================================================
